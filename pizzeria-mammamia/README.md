@@ -1,13 +1,24 @@
-# Pizzería Mamma Mía - Hito 5
+# 🍕 Pizzería Mamma Mía – Hito 6
 
-Este proyecto corresponde al **Hito 5 del desafío Pizzería Mamma Mía**, donde se implementa el enrutamiento con **React Router** para gestionar las vistas principales de la aplicación.
+## 📌 Descripción
+Este proyecto corresponde al **Hito 6** del desafío de React en Desafío Latam.  
+El objetivo es implementar **manejo de estado global** utilizando **Context API** para gestionar el carrito de compras de la aplicación.
 
 ---
 
-## 🚀 Instalación y ejecución
+## 🚀 Requerimientos cumplidos
+1. **CartContext** creado para manejar el carrito de compras.  
+2. **Navbar** consume el contexto y muestra el total del carrito.  
+3. **Home** permite añadir productos al carrito desde cada card.  
+4. **Cart** muestra los productos agregados, permite eliminarlos y calcula el total.  
+5. El **total** se sincroniza entre Navbar y Cart.  
 
-### 1. Backend
-1. Clonar el repositorio.
-2. Entrar a la carpeta del backend:
-   ```bash
-   cd simple-api-backend-nodejs-express-fs-json-jwt-main
+---
+
+## 🛠️ Tecnologías utilizadas
+- React + Vite
+- Context API
+- CSS para estilos básicos
+
+---
+

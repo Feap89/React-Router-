@@ -1,22 +1,16 @@
-import { useEffect, useState } from "react";
+import { useContext } from "react";
+import { CartContext } from "../context/CartContext";
 
-const Home = () => {
-  const [pizzas, setPizzas] = useState([]);
-
-  useEffect(() => {
-    fetch("http://localhost:5000/api/pizzas")
-      .then((res) => res.json())
-      .then((data) => setPizzas(data))
-      .catch((err) => console.error("Error al cargar pizzas:", err));
-  }, []);
+const Home = ({ pizzas }) => {
+  const { addToCart } = useContext(CartContext);
 
   return (
-    <div className="pizzas-container">
+    <div className="cards">
       {pizzas.map((pizza) => (
-        <div key={pizza.id} className="pizza-card">
-          <img src={pizza.img} alt={pizza.name} />
+        <div key={pizza.id} className="card">
           <h3>{pizza.name}</h3>
-          <p>Precio: ${pizza.price}</p>
+          <p>${pizza.price}</p>
+          <button onClick={() => addToCart(pizza)}>Añadir</button>
         </div>
       ))}
     </div>
