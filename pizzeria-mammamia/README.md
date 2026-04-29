@@ -1,6 +1,6 @@
-# Pizzería Mamma Mía - Hito 4
+# Pizzería Mamma Mía - Hito 5
 
-Este proyecto corresponde al **Hito 4 del desafío Pizzería Mamma Mía**, donde se integra un backend con Node.js/Express y un frontend en React para consumir datos reales de pizzas.
+Este proyecto corresponde al **Hito 5 del desafío Pizzería Mamma Mía**, donde se implementa el enrutamiento con **React Router** para gestionar las vistas principales de la aplicación.
 
 ---
 
@@ -11,4 +11,3 @@ Este proyecto corresponde al **Hito 4 del desafío Pizzería Mamma Mía**, donde
 2. Entrar a la carpeta del backend:
    ```bash
    cd simple-api-backend-nodejs-express-fs-json-jwt-main
-
